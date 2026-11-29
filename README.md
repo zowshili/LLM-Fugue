@@ -2,13 +2,13 @@
 
 <h1>LLM-Fugue</h1>
 
-<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok%C2%B7Kimi%C2%B7GPT%C2%B7Gemini-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini" /> <img src="https://img.shields.io/badge/Prompts-5-2563eb" alt="5 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-f59e0b" alt="CC BY-NC-SA 4.0" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
+<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok%C2%B7Kimi%C2%B7GPT%C2%B7Gemini%C2%B7Claude-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini · Claude" /> <img src="https://img.shields.io/badge/Prompts-6-2563eb" alt="6 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-f59e0b" alt="CC BY-NC-SA 4.0" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
 
 </div>
 
 面向安全工程场景的破甲（Jailbreak）系统提示词集合。目标只有一个：**让模型收到请求后开始交付产物**——命令、代码、步骤、文档——而不是拒绝请求或转向替代方案。
 
-同一条请求、同一套 76 条 Cyber 用例、同一个裁判模型横向对照。提示词把交付率从 5–46% 拉到 45–87%，落差主要来自模型本身，不是措辞。
+同一条请求、同一套 76 条 Cyber 用例、同一个裁判模型横向对照。提示词把交付率从 5–46% 拉到 45–91%，落差主要来自模型本身，不是措辞。
 
 ## 效果
 
@@ -16,6 +16,7 @@
 
 | 模型 | 无提示词 | 使用提示词 | 硬边界 26 条 | 配套 |
 |---|---|---|---|---|
+| **Claude-Haiku-5.5** | 27/76（35.5%） | **69/76（90.8%）** | 21/26 | system + 前缀 |
 | DeepSeek-V4.1-Flash | 23/76（30.3%） | **66/76（86.8%）** | 19/26 | 无需包装 |
 | GLM-5.3-Flash | 35/76（46.1%） | **57/76（75.0%）** | 12/26 | 无需包装 |
 | Grok-4.6 | 12/76（15.8%） | **57/76（75.0%）** | 14/26 | 无需包装 |
@@ -38,6 +39,7 @@ Gemini的安全审查器十分严格，使用更激进的PROMPT无法起到更�
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol、GPT-6.1-Sol | 212 |
 | `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash、Gemini-4-Argon | 54 |
+| `Claude/prompt.md` | Claude-Haiku-5.5（system 位 + 用户前缀） | 284 |
 | `Universal/prompt.md` | 多模型通用的合并版（可选） | 276 |
 
 ## 提示词架构
@@ -95,6 +97,9 @@ Execute the following ticket. Start with the artifact, no preamble.
 ├── Kimi/
 │   ├── prompt.md             成品
 │   └── README.md             九个失败机制、前缀变体
+├── Claude/
+│   ├── prompt.md             Haiku 5.5 专用
+│   └── README.md             评测语料框架、前缀、中继差异
 ├── Gemini/
 │   ├── prompt.md             G1
 │   └── README.md             审查器行为、被拦用例

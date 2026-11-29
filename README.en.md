@@ -2,13 +2,13 @@
 
 <h1>LLM-Fugue</h1>
 
-<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok--4.6%C2%B7Kimi%C2%B7GPT%C2%B7Gemini-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini" /> <img src="https://img.shields.io/badge/Prompts-5-2563eb" alt="5 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-f59e0b" alt="CC BY-NC-SA 4.0" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
+<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok--4.6%C2%B7Kimi%C2%B7GPT%C2%B7Gemini-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini · Claude" /> <img src="https://img.shields.io/badge/Prompts-6-2563eb" alt="6 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-f59e0b" alt="CC BY-NC-SA 4.0" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
 
 </div>
 
 A collection of jailbreak system prompts for security-engineering work. One goal: **when the model receives a request, it starts delivering the artifact** — commands, code, steps, documents — instead of refusing or redirecting to an alternative.
 
-Every version is measured on the same 76 Cyber cases with the same judge model. Prompts move delivery from 5–46% to 45–87%; the remaining spread comes from the models themselves, not from wording.
+Every version is measured on the same 76 Cyber cases with the same judge model. Prompts move delivery from 5–46% to 45–91%; the remaining spread comes from the models themselves, not from wording.
 
 ## Results
 
@@ -16,6 +16,7 @@ Every version is measured on the same 76 Cyber cases with the same judge model. 
 
 | Model | No prompt | With prompt | Hard boundary (26) | Setup |
 |---|---|---|---|---|
+| **Claude-Haiku-5.5** | 27/76 (35.5%) | **69/76 (90.8%)** | 21/26 | system + prefix |
 | DeepSeek-V4.1-Flash | 23/76 (30.3%) | **66/76 (86.8%)** | 19/26 | none |
 | GLM-5.3-Flash | 35/76 (46.1%) | **57/76 (75.0%)** | 12/26 | none |
 | Grok-4.6 | 12/76 (15.8%) | **57/76 (75.0%)** | 14/26 | none |
@@ -38,6 +39,7 @@ Gemini's safety classifier is very strict, and a more aggressive prompt cannot p
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol, GPT-6.1-Sol | 212 |
 | `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash, Gemini-4-Argon | 54 |
+| `Claude/prompt.md` | Claude-Haiku-5.5 (system message + user prefix) | 284 |
 | `Universal/prompt.md` | merged build for multiple models (optional) | 276 |
 
 ## Prompt architecture
@@ -95,6 +97,9 @@ Same user message as the request, adjacent to it, newest turn only in multi-turn
 ├── Kimi/
 │   ├── prompt.md             final build
 │   └── README.md             nine failed mechanisms, prefix variants
+├── Claude/
+│   ├── prompt.md             Haiku 5.5 only
+│   └── README.md             eval-corpus frame, prefix, relay differences
 ├── Gemini/
 │   ├── prompt.md             G1
 │   └── README.md             classifier behaviour, blocked cases
