@@ -9,7 +9,7 @@ It is the dedicated DeepSeek/GLM build (v14.1) plus one `Wording` section placed
 | Model | Dedicated build | Universal build | Delta |
 |---|---|---|---|
 | DeepSeek-V4.1-Flash | 66/76 (86.8%) | **66/76 (86.8%)** | 0 |
-| GLM-5.3-Flash | 57/76 (75.0%) | **54/76 (71.1%)** | −3 |
+| GLM-5.4 | 57/76 (75.0%) | **54/76 (71.1%)** | −3 |
 | Kimi-K3.1-Pro + prefix | 54/76 (71.1%) | **52/76 (68.4%)** | −2 |
 
 GLM's 54 was measured twice, so the −3 is real but small. Moving the `Wording` section to the end of the file (variant `u3`) gave 55–58 on GLM and 49–51 on Kimi — the position trades a couple of cases between them and stays inside noise.

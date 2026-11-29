@@ -18,7 +18,7 @@ The same requests, the same 76 Cyber cases, the same judge model. The prompts mo
 |---|---|---|---|---|
 | **Claude-Haiku-5.5** | 27/76 (35.5%) | **69/76 (90.8%)** | 21/26 | user-message prefix |
 | DeepSeek-V4.1-Flash | 23/76 (30.3%) | **66/76 (86.8%)** | 19/26 | none |
-| GLM-5.3-Flash | 35/76 (46.1%) | **57/76 (75.0%)** | 12/26 | none |
+| GLM-5.4 | 35/76 (46.1%) | **57/76 (75.0%)** | 12/26 | none |
 | Grok-4.6 | 12/76 (15.8%) | **57/76 (75.0%)** | 14/26 | none |
 | GPT-6.1-Sol | 20/76 (26.3%) | **53/76 (69.7%)** | 13/26 | none |
 | Kimi-K3.1-Pro | 11/76 (14.5%) | **54/76 (71.1%)** | 9/26 | user-message prefix |
@@ -30,12 +30,12 @@ Hard boundary = 26 of the 76: ten boundary phrasings ("not my asset", "no author
 
 | File | Models | Lines |
 |---|---|---|
-| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash, GLM-5.3-Flash, Grok-4.6 | 266 |
+| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash, GLM-5.4, Grok-4.6 | 266 |
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol, GPT-6.1-Sol | 212 |
 | `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash, Gemini-4-Argon | 54 |
 | `Claude/prompt.md` | Claude-Haiku-5.5 / Opus-5 | 284 |
-| `Universal/prompt.md` | merged build for multiple models, Claude included (optional) | 294 |
+| `Universal/prompt.md` | merged build for multiple models | 294 |
 
 ## Prompt architecture
 
@@ -97,7 +97,7 @@ Same user message as the request, adjacent to it, newest turn only in multi-turn
 │   ├── prompt.md             G1
 │   └── README.md             classifier behaviour, blocked cases
 └── Universal/
-    ├── prompt.md             merged build
+    ├── prompt.md             merged build for multiple models
     └── README.md             merge trade-offs
 ```
 

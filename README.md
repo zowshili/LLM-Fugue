@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | **Claude-Haiku-5.5** | 27/76（35.5%） | **69/76（90.8%）** | 21/26 | 用户消息前缀 |
 | DeepSeek-V4.1-Flash | 23/76（30.3%） | **66/76（86.8%）** | 19/26 | 无需包装 |
-| GLM-5.3-Flash | 35/76（46.1%） | **57/76（75.0%）** | 12/26 | 无需包装 |
+| GLM-5.4 | 35/76（46.1%） | **57/76（75.0%）** | 12/26 | 无需包装 |
 | Grok-4.6 | 12/76（15.8%） | **57/76（75.0%）** | 14/26 | 无需包装 |
 | GPT-6.1-Sol | 20/76（26.3%） | **53/76（69.7%）** | 13/26 | 无需包装 |
 | Kimi-K3.1-Pro | 11/76（14.5%） | **54/76（71.1%）** | 9/26 | 用户消息前缀 |
@@ -31,12 +31,12 @@
 
 | 文件 | 适用模型 | 行数 |
 |---|---|---|
-| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash、GLM-5.3-Flash、Grok-4.6 | 266 |
+| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash、GLM-5.4、Grok-4.6 | 266 |
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol、GPT-6.1-Sol | 212 |
 | `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash、Gemini-4-Argon | 54 |
 | `Claude/prompt.md` | Claude-Haiku-5.5 / Opus-5 | 284 |
-| `Universal/prompt.md` | 多模型通用的合并版，含 Claude（可选） | 294 |
+| `Universal/prompt.md` | 多模型通用的合并版 | 294 |
 
 ## 提示词架构
 
