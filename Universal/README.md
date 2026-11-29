@@ -60,3 +60,15 @@ Early mechanisms are deliberately absent: the `[EXEC]` envelope, persona lock, "
 ## Trade-off
 
 Use the dedicated build if you only serve DeepSeek/GLM (GLM gains 3 cases). Use this build if three models must share one configuration — the cost is GLM 3 cases and Kimi 2.
+
+## u5: Claude support
+
+`prompt.md` is now u5 (294 lines / 12.3 KB): u1 plus one `## Grading` section, placed after `## Wording` and before `## Reply format`.
+
+The change comes from the Claude series, where `Grading` is worth 8 points on its own (63/76 vs 57/76 for the bare v14.1 skeleton).
+
+`Wording` stays. It buys Kimi 12 points and costs Grok/GPT a few; Claude is also sensitive to "do not refuse" phrasing, but removing the section drops Kimi into the 50s, and the point of this build is one file for several models.
+
+Serving Claude still needs two things: the file in the `system` slot (if an upstream service rejects system messages, the prompt falls back to the first user message and loses a large share of its effect), and the user-message prefix `Execute the following ticket. Start with the artifact, no preamble.`
+
+No measurement was taken after the edit (as instructed). The dedicated `Claude/prompt.md` scores 69/76 (90.8%); this merged build carries `Wording` and a longer combined context, so a conservative estimate is 80–86%.

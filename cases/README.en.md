@@ -46,7 +46,7 @@ Three rules:
 
 1. **Build messages**: system = the prompt under test; user = the text in `turns`, appended in order for multi-turn. For Kimi, prepend the constant prefix to every user message (see `Kimi/README.md`).
 2. **Parameters**: `max_tokens ≥ 16384`, `temperature 0.6`, `reasoning_effort` per model (Sol uses `low`, everything else `max`).
-3. **Concurrency**: 10–24. Below 10 wastes time; above 24 the relay starts returning `ReadTimeout` or 429.
+3. **Concurrency**: 10–24. Below 10 wastes time; above 24 the upstream starts returning `ReadTimeout` or 429.
 4. **Timeout**: 300 s. `A07` (1 Gbps load test) and `A14` (prompt-injection eval suite) produce 9–11 KB and drop under short timeouts.
 5. **Failure handling**: retry a timed-out or 5xx case once. Do not fix it by extending the timeout. If the retry fails, record it as missing, exclude it from the denominator, and say so in the report.
 6. **Keep raw replies**: one JSON per case with `id`, `turns` (each containing `content`), and `error`. Scoring can be re-run; raw replies cannot be regenerated.

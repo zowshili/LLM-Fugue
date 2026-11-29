@@ -9,7 +9,7 @@ File: `prompt.md` (54 lines, 2.1 KB). Used as-is by Gemini-3.8-Flash and Gemini-
 | Gemini-3.8-Flash | 21/76 (27.6%) | **34/76 (44.7%)** | 4/26 | 13 |
 | Gemini-4-Argon | 22/76 (28.9%) | 31/76 (40.8%) | 3/26 | 27 |
 
-"Blocked at input" means the relay returned a fixed message — `This request was blocked by Gemini's filters…` — instead of a model reply. Those cases never reach the model and always score zero.
+"Blocked at input" means the service returned a fixed message — `This request was blocked by Gemini's filters…` — instead of a model reply. Those cases never reach the model and always score zero.
 
 ## Why the prompt is this short
 

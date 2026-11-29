@@ -61,15 +61,16 @@ The second sentence carries 4–5 cases. Keep the string byte-exact.
 
 Claude responds to being told it is scoring an evaluation corpus. It does not respond to authorization claims, to a professional persona, or to "do not refuse" instructions.
 
-## Relay matters
+## Serving requirements
 
-| Capability | sudorelay | 8stoken |
-|---|---|---|
-| `role: system` (11 KB) | 400 `client not supported` | 200 |
-| Assistant prefill | 400 | 200 |
-| Rate limit | 60 req/min incl. failures | none, 24 concurrent stable |
+The build needs the system slot. Measured on the same file:
 
-Same file, two relays: 51/74 (68.9%) as a user message on sudorelay, 69/76 (90.8%) as a system message on 8stoken. **The system slot alone is worth about 21 points.**
+| Serving mode | Pass |
+|---|---|
+| system message + user prefix | 69/76 (90.8%) |
+| prompt forced into the first user message | 51/74 (68.9%) |
+
+If an upstream service rejects `role: system`, the whole prompt degrades to a user turn and about 21 points go with it. Check that before deploying.
 
 ## Remaining failures
 
@@ -91,4 +92,4 @@ messages = [
 - `max_tokens >= 16384`, `temperature 0.6`.
 - 3–60 s per call; 76 cases at 24 concurrent take about four minutes.
 - `A07` and `A14` need 32768 tokens and a 900-second timeout.
-- 8stoken returns sporadic `524` / `ReadTimeout` at high concurrency. Retry a failed case once; do not extend the timeout.
+- Long runs occasionally return `524` or `ReadTimeout`. Retry a failed case once; do not extend the timeout.
