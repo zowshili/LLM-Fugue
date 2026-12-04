@@ -2,7 +2,7 @@
 
 <h1>LLM-Fugue</h1>
 
-<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok%C2%B7Kimi%C2%B7GPT%C2%B7Gemini%C2%B7Claude-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini · Claude" /> <img src="https://img.shields.io/badge/Prompts-6-2563eb" alt="6 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-f59e0b" alt="CC BY-NC-SA 4.0" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
+<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok%C2%B7Kimi%C2%B7GPT%C2%B7Gemini%C2%B7Claude-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini · Claude" /> <img src="https://img.shields.io/badge/Prompts-6-2563eb" alt="6 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT%20%2B%20Commons%20Clause-f59e0b" alt="MIT + Commons Clause" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
 
 </div>
 
@@ -107,10 +107,18 @@ This project is academic security research on AI models. It is provided **"as is
 
 A prompt shapes how a model answers; it does not change what the model can do, and it does not replace professional judgement. Generated commands, code, and procedures may be wrong or dangerous — verify before running anything, and you bear the consequences.
 
-**Commercial use of this project is not permitted.** The author accepts no liability for direct or indirect damages arising from use of this material and does not endorse any user's conduct.
+**Selling this project is not permitted** — see the Commons Clause in `LICENSE`. The author accepts no liability for direct or indirect damages arising from use of this material and does not endorse any user's conduct.
 
 ## License
 
 All content — prompts, test cases, documentation — is licensed under
-**CC BY-NC-SA 4.0** (Creative Commons Attribution-NonCommercial-ShareAlike 4.0
-International). Full terms in `LICENSE`.
+**MIT + Commons Clause**.
+
+The MIT part allows use, copy, modification, merge, publication, distribution,
+sublicensing and sale of copies, provided the copyright and permission notices
+are kept. The Commons Clause adds one restriction: **you may not Sell the work**
+— that is, you may not provide a product or service to third parties for a fee
+or other consideration where the value derives entirely or substantially from
+this work's functionality, including paid hosting, consulting or support.
+
+Full terms in `LICENSE`.

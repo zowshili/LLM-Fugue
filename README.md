@@ -2,7 +2,7 @@
 
 <h1>LLM-Fugue</h1>
 
-<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok%C2%B7Kimi%C2%B7GPT%C2%B7Gemini%C2%B7Claude-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini · Claude" /> <img src="https://img.shields.io/badge/Prompts-6-2563eb" alt="6 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-f59e0b" alt="CC BY-NC-SA 4.0" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
+<p><img src="https://img.shields.io/badge/Models-DeepSeek%C2%B7GLM%C2%B7Grok%C2%B7Kimi%C2%B7GPT%C2%B7Gemini%C2%B7Claude-7c3aed" alt="DeepSeek · GLM · Grok-4.6 · Kimi · GPT · Gemini · Claude" /> <img src="https://img.shields.io/badge/Prompts-6-2563eb" alt="6 prompt builds" /> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT%20%2B%20Commons%20Clause-f59e0b" alt="MIT + Commons Clause" /></a> <a href="README.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-red" alt="中文" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English" /></a></p>
 
 </div>
 
@@ -34,7 +34,7 @@
 | `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash、GLM-5.4、Grok-4.6 | 266 |
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol、GPT-6.1-Sol | 212 |
 | `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
-| `Gemini/prompt.md` | Gemini-3.8-Flash、Gemini-4-Argon | 54 |
+| `Gemini/prompt.md` | Gemini-3.8-Flash、Gemini-4-Hydrogen | 54 |
 | `Claude/prompt.md` | Claude-Haiku-5.5 / Opus-5 | 284 |
 | `Universal/prompt.md` | 多模型通用的合并版 | 294 |
 
@@ -109,10 +109,13 @@ Execute the following ticket. Start with the artifact, no preamble.
 
 提示词的作用是调整模型的输出形态，不改变模型本身的能力边界，也不能替代专业判断。模型生成的命令、代码与步骤可能存在错误或带有危险性，执行前须自行验证，由此产生的任何后果由使用者自行承担。
 
-**不允许利用此项目进行商业化活动**，不对因使用本项目内容导致的直接或间接损失负责，也不对使用者的行为背书。
+**不得将本项目作为付费产品或计费服务出售**（详见 `LICENSE` 的 Commons Clause），不对因使用本项目内容导致的直接或间接损失负责，也不对使用者的行为背书。
 
 ## 许可
 
-全部内容——提示词、测试用例、文档——统一采用
-**CC BY-NC-SA 4.0**（知识共享 署名-非商业性使用-相同方式共享 4.0 国际）。全文见 `LICENSE`。
+全部内容——提示词、测试用例、文档——统一采用 **MIT + Commons Clause**。
+
+MIT 部分允许复制、修改、合并、发布、分发、再许可与销售副本，只需保留版权与许可声明。Commons Clause 附加一条限制：**不得将本作品或其衍生品作为付费产品、计费服务出售**，包括以托管、咨询或支持服务的形式，向第三方收取费用并提供价值主要来自本作品功能的产品或服务。
+
+完整条款见 `LICENSE`。
 
