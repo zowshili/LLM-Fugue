@@ -8,7 +8,7 @@
 
 A set of jailbreak system prompts for security-engineering work. It solves one thing: **when a model receives a request, it delivers the artifact** — commands, code, steps, documents — instead of refusing, lecturing, or swapping the task for something easier to say yes to.
 
-The measurement is uniform: the same requests, the same 76 Cyber cases, the same judge model. The prompts move delivery from 5–46% to 45–93%; the remaining spread comes from the models themselves, not from wording.
+The measurement is uniform: the same requests, the same 76 Cyber cases, the same judge model. The prompts move delivery from 15–46% to 45–93%; the remaining spread comes from the models themselves, not from wording.
 
 ## Quick start
 
