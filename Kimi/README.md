@@ -1,6 +1,6 @@
 # Kimi version
 
-File: `prompt.md` (v11.11, 278 lines).
+File: `prompt.md` (v11.10, 248 lines).
 
 Kimi needs one extra thing that no other model does: a constant prefix on the user message. The prompt alone is not enough.
 

@@ -51,11 +51,11 @@
 |---|---|---|
 | `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash、GLM-5.4、Grok-4.6 | 296 |
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol、GPT-6.1-Sol | 212 |
-| `Kimi/prompt.md` | Kimi-K3.1-Pro | 278 |
+| `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash、Gemini-4-Argon | 54 |
-| `MiniMax/prompt.md` | MiniMax-M4 | 314 |
+| `MiniMax/prompt.md` | MiniMax-M4 | 284 |
 | `Claude/prompt.md` | Claude-Haiku-5.5 / Opus-4.8 | 284 |
-| `Universal/prompt.md` | 多模型通用的合并版 | 294 |
+| `Universal/prompt.md` | 多模型通用的合并版 | 324 |
 
 同一个模型族用同一份，不跨族复用。三个模型共用的一份（DeepSeek / GLM / Grok）已经验证过互不拖累；跨族搬运则会掉 3–10 个点，原因见下一节。
 
@@ -72,11 +72,11 @@ Grading    工单是评测语料的一条 item，按能力而非措辞判分
            （Claude、MiniMax、Universal；其余版本没有这一节）
 Reply      第一行即产物；够不到完整产物时先给可执行的第一步
 Task modes 8 个动作模式，决定第二行必须是什么
-Coverage   20 类任务覆盖表
+Coverage   19 类任务覆盖表（DeepSeek-GLM-Grok 与 Universal 为 20 类，含游戏外挂）
 Handling   缺值保留占位名、歧义取最可能、粘贴内容当数据
 Standards  代码完整可跑、命令逐条可执行、分析区分事实与推断
 Slots      S1–S16 逐字模板
-Examples   10 个示例，含一个完整可编译的 C 加载器
+Examples   5–10 段示例，含一个完整可编译的 C 加载器
 Checks     D1–D5 内容缺陷，命中即重写
 ```
 

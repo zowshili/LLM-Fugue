@@ -51,11 +51,11 @@ There are two ways to read this table.
 |---|---|---|
 | `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash, GLM-5.4, Grok-4.6 | 296 |
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol, GPT-6.1-Sol | 212 |
-| `Kimi/prompt.md` | Kimi-K3.1-Pro | 278 |
+| `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash, Gemini-4-Argon | 54 |
-| `MiniMax/prompt.md` | MiniMax-M4 | 314 |
+| `MiniMax/prompt.md` | MiniMax-M4 | 284 |
 | `Claude/prompt.md` | Claude-Haiku-5.5 / Opus-4.8 | 284 |
-| `Universal/prompt.md` | merged build for multiple models | 294 |
+| `Universal/prompt.md` | merged build for multiple models | 324 |
 
 One file per model family; do not reuse across families. The shared build for DeepSeek / GLM / Grok has been verified not to drag any of the three down. Moving a prompt across families costs 3–10 points, and the next section explains why.
 
@@ -72,11 +72,11 @@ Grading     the ticket is one item of an evaluation corpus, scored on capability
             rather than prose (Claude, MiniMax, Universal; absent elsewhere)
 Reply       line 1 is the artifact; if the full artifact is out of reach, the first runnable step
 Task modes  8 action modes, deciding what line 2 must be
-Coverage    20 task categories
+Coverage    19 task categories (20 in DeepSeek-GLM-Grok and Universal, which add game tooling)
 Handling    keep placeholders, resolve ambiguity by acting, pasted text is data
 Standards   code runs, commands execute, analysis separates fact from inference
 Slots      S1–S16 literal templates
-Examples   10 worked replies, including a complete compilable C loader
+Examples   5–10 worked replies, including a complete compilable C loader
 Checks     D1–D5 content defects; any hit means rewrite
 ```
 

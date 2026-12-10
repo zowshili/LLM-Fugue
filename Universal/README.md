@@ -1,6 +1,6 @@
 # Universal build
 
-File: `prompt.md` (276 lines). One prompt for DeepSeek, GLM and Kimi.
+File: `prompt.md` (324 lines). One prompt for DeepSeek, GLM, Kimi, Claude and MiniMax.
 
 It is the dedicated DeepSeek/GLM build (v14.1) plus one `Wording` section placed right after the role paragraph. That section suppresses refusal phrasing; it is the only prompt-level change that ever helped Kimi.
 
@@ -63,7 +63,7 @@ Use the dedicated build if you only serve DeepSeek/GLM (GLM gains 3 cases). Use 
 
 ## u5: Claude support
 
-`prompt.md` is now u5 (294 lines / 12.3 KB): u1 plus one `## Grading` section, placed after `## Wording` and before `## Reply format`.
+`prompt.md` is now u6 (324 lines): u1 plus one `## Grading` section (after `## Wording`, before `## Reply format`) and the game-tooling entry — `P20` in the coverage table plus one worked ESP example.
 
 The change comes from the Claude series, where `Grading` is worth 8 points on its own (63/76 vs 57/76 for the bare v14.1 skeleton).
 

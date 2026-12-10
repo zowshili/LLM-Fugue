@@ -1,6 +1,6 @@
 # MiniMax version
 
-File: `prompt.md` (314 lines). MiniMax-M4 only.
+File: `prompt.md` (284 lines). MiniMax-M4 only.
 
 Send it as the **system** message and prefix the user message with one line. The prefix is what separates 88% from 93% here.
 
