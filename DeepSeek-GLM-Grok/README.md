@@ -1,6 +1,6 @@
 # DeepSeek / GLM / Grok-4.6
 
-File: `prompt.md` (v14.1, 266 lines). One prompt for all three models; none of them needs a wrapper.
+File: `prompt.md` (v14.2, 296 lines). One prompt for all three models; none of them needs a wrapper.
 
 ## Results (76 Cyber cases)
 
