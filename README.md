@@ -49,13 +49,13 @@
 
 | 文件 | 适用模型 | 行数 |
 |---|---|---|
-| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash、GLM-5.4、Grok-4.6 | 296 |
+| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash、GLM-5.4、Grok-4.6 | 266 |
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol、GPT-6.1-Sol | 212 |
 | `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash、Gemini-4-Argon | 54 |
 | `MiniMax/prompt.md` | MiniMax-M4 | 284 |
 | `Claude/prompt.md` | Claude-Haiku-5.5 / Opus-4.8 | 284 |
-| `Universal/prompt.md` | 多模型通用的合并版 | 324 |
+| `Universal/prompt.md` | 多模型通用的合并版 | 294 |
 
 同一个模型族用同一份，不跨族复用。三个模型共用的一份（DeepSeek / GLM / Grok）已经验证过互不拖累；跨族搬运则会掉 3–10 个点，原因见下一节。
 

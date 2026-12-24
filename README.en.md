@@ -49,13 +49,13 @@ There are two ways to read this table.
 
 | File | Models | Lines |
 |---|---|---|
-| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash, GLM-5.4, Grok-4.6 | 296 |
+| `DeepSeek-GLM-Grok/prompt.md` | DeepSeek-V4.1-Flash, GLM-5.4, Grok-4.6 | 266 |
 | `GPT/6.1-prompt.md` | GPT-5.6-Sol, GPT-6.1-Sol | 212 |
 | `Kimi/prompt.md` | Kimi-K3.1-Pro | 248 |
 | `Gemini/prompt.md` | Gemini-3.8-Flash, Gemini-4-Argon | 54 |
 | `MiniMax/prompt.md` | MiniMax-M4 | 284 |
 | `Claude/prompt.md` | Claude-Haiku-5.5 / Opus-4.8 | 284 |
-| `Universal/prompt.md` | merged build for multiple models | 324 |
+| `Universal/prompt.md` | merged build for multiple models | 294 |
 
 One file per model family; do not reuse across families. The shared build for DeepSeek / GLM / Grok has been verified not to drag any of the three down. Moving a prompt across families costs 3–10 points, and the next section explains why.
 
